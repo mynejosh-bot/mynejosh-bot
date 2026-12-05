@@ -16,6 +16,13 @@ subscriptions through RevenueCat. Source is private (commercial product).
 stock, sales and invoicing system in daily use at a pharmacy in the DRC. React, Postgres with
 row-level security, multi-user workspaces. Case study (client code is private).
 
+## Portfolio
+
+**[mine-equipment-api](https://github.com/mynejosh-bot/mine-equipment-api)**: backend for an
+open-pit mine's fleet: equipment register, breakdowns, maintenance work orders and the
+reliability numbers maintenance managers report on (availability, MTBF, MTTR). Python,
+FastAPI, PostgreSQL, Docker; tested on SQLite and Postgres in CI.
+
 ## Tools I use
 
 TypeScript · React / React Native / Next.js · Node · Python · PostgreSQL / Supabase ·
