@@ -23,6 +23,10 @@ open-pit mine's fleet: equipment register, breakdowns, maintenance work orders a
 reliability numbers maintenance managers report on (availability, MTBF, MTTR). Python,
 FastAPI, PostgreSQL, Docker; tested on SQLite and Postgres in CI.
 
+**[mine-ops-dashboard](https://github.com/mynejosh-bot/mine-ops-dashboard)**: the web
+dashboard on top of that API: fleet availability against target, downtime by cause, machines
+down now and services overdue. Next.js server components, TypeScript, Recharts.
+
 ## Tools I use
 
 TypeScript · React / React Native / Next.js · Node · Python · PostgreSQL / Supabase ·
